@@ -1,0 +1,4 @@
+Name: John Lester Untalan | Grade: 95.0 | Letter: (A) | Status: Passed
+Name: Juan Dela Cruz | Grade: 74.0 | Letter: (C) | Status: Failed
+Name: Maria Santos | Grade: 88.0 | Letter: (B) | Status: Passed
+Name: Robin Hood | Grade: 75.0 | Letter: (C) | Status: Passed

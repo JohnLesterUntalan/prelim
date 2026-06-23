@@ -1,0 +1,18 @@
+Product Name: Lucky Me Instant Noodles 
+Price: 15.0 
+Price Category: Budget 
+Stock: 50 
+Stock Status: OK
+--------------------------------------------------
+Product Name: Palmolive Shampoo 
+Price: 89.0 
+Price Category: Mid-range 
+Stock: 6 
+Stock Status: LOW STOCK - Reorder needed
+--------------------------------------------------
+Product Name: Dove Body Wash 
+Price: 250.0 
+Price Category: Premium 
+Stock: 3 
+Stock Status: LOW STOCK - Reorder needed
+--------------------------------------------------
