@@ -16,3 +16,9 @@ Price Category: Premium
 Stock: 3 
 Stock Status: LOW STOCK - Reorder needed
 --------------------------------------------------
+Product Name: Purefoods Corned Beef 
+Price: 185.0 
+Price Category: Mid-range 
+Stock: 5 
+Stock Status: LOW STOCK - Reorder needed
+--------------------------------------------------

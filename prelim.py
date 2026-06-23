@@ -3,61 +3,42 @@
 # Prelim Exam - 2nd Year IT
 # ======================================================
 
-def get_letter_grade(grade):
-    if grade >= 90:
-        return 'A'
-    elif grade >= 80:
-        return 'B'
-    elif grade >= 70:
-        return 'C'
-    elif grade >= 60:
-        return 'D'
+def get_price_category(price):
+    if price < 50:
+        return "Budget"
+    elif 50 <= price <= 199:
+        return "Mid-range"
     else:
-        return 'F'
+        return "Premium"
     
-def check_pass_or_fail(grade):
-    if grade >= 75:
-        return "Passed"
+def check_stock_level(stock):
+    if stock >= 10:
+        return "OK"
     else:
-        return "Failed"
+        return "LOW STOCK - Reorder needed"
     
-def save_student_record(first_name, last_name, grade, letter_grade, status):
-    with open("H:\\python\\py\\grades.txt", 'a') as file:
-        file.write(f"Name: {first_name} {last_name} | Grade: {grade} | Letter: ({letter_grade}) | Status: {status}\n")
+def save_product(name, price, price_category, stock, stock_status):
+    with open("H:\\python\\py\\inventory.txt", 'a') as file:
+        file.write(f"Product Name: {name} \nPrice: {price} \nPrice Category: {price_category} \nStock: {stock} \nStock Status: {stock_status}\n")
+        file.write("--------------------------------------------------\n")
 
 while True:
-    print("\n--- Student Grades Management ---")
 
-    first_name = input("Enter student's first name: ").strip()
-    last_name = input("Enter student's last name: ").strip()
+    product_name = input("\nEnter product name: ").strip()
+    price = float(input("Enter product price (in pesos): "))
+    stock = int(input("Enter quantity in stock: "))
 
-    while True:
-        try:
-            grade = float(input("Enter student's grade (0-100): "))
-            if 0 <= grade <= 100:
-                break
-            else:
-                print("Please enter a valid grade between 0 and 100.")
-        except ValueError:
-            print("Invalid input. Please enter a numeric grade.")
+    price_category = get_price_category(price)
+    stock_status = check_stock_level(stock)
 
-    letter_grade = get_letter_grade(grade)
-    status = check_pass_or_fail(grade)
+    print("\nPrice Category:", price_category)
+    print("Stock Status:", stock_status)
+    print("Product saved to inventory!")
 
-    print("\nLetter Grade:", letter_grade)
-    print("Status:", status)
+    save_product(product_name, price, price_category, stock, stock_status)
 
-    save_student_record(first_name, last_name, grade, letter_grade, status)
-
-    print("Record saved successfully!")
-
-    choice = input("\nDo you want to add another student? (yes/no): ").strip().lower()
+    choice = input("\nAdd another product? (yes/no): ").strip().lower()
 
     if choice != "yes" and choice != "y":
-        print("\nAll student records have been saved. Goodbye!")
+        print("\nInventory update complete. Goodbye!")
         break
-                        
-
-                    
-
-
